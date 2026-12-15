@@ -1,12 +1,12 @@
 {
-  "name": "Yah Massage",
-  "short_name": "Yah",
+  "name": "uh",
+  "short_name": "uh",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
   "background_color": "#ffffff",
   "theme_color": "#ffffff",
   "icons": [
-    { "src": "/favicon-192x192.png?v=12", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" }
+    { "src": "/favicon-192x192.png?v=13", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" }
   ]
 }
