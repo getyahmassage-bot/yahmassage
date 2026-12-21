@@ -1,12 +1,12 @@
 {
-  "name": "FAK",
-  "short_name": "FAK",
+  "name": "Yah Massage",
+  "short_name": "Yah",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
   "background_color": "#ffffff",
   "theme_color": "#ffffff",
   "icons": [
-    { "src": "/favicon.svg?v=14", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+    { "src": "/favicon.svg?v=15", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
   ]
 }
